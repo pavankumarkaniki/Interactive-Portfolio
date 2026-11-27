@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/img/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080A10" />
+    <meta
+      name="description"
+      content="K. Pavan Kumar — Software Engineer | Full Stack Developer building scalable web applications, intuitive interfaces, and interactive digital products."
+    />
+    <meta property="og:title" content="K. Pavan Kumar — Software Engineer | Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Portfolio of K. Pavan Kumar — Software Engineer at Aspirella building interactive EdTech platforms, React/Node.js applications, and 3D web experiences."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/img/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <title>K. Pavan Kumar — Software Engineer | Full Stack Developer</title>
+    <script type="text/javascript">
+      (function () {
+        try {
+          var saved = localStorage.getItem('pk_portfolio_theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+          } else {
+            document.documentElement.classList.remove('light');
+            document.documentElement.classList.add('dark');
+          }
+          var savedAccent = localStorage.getItem('pk_portfolio_accent');
+          if (savedAccent) {
+            document.documentElement.setAttribute('data-accent', savedAccent);
+          } else {
+            document.documentElement.setAttribute('data-accent', 'aqua');
+          }
+        } catch (e) {}
+      })();
+      var log = console.log;
+      console.log = function () {
+        var args = Array.prototype.slice.call(arguments);
+        if (args[0] && typeof args[0] === 'string' && args[0].indexOf('[HMR]') !== -1) {
+          return;
+        }
+        log.apply(console, args);
+      };
+    </script>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this application.</noscript>
+    <div id="root"></div>
+  </body>
+</html>

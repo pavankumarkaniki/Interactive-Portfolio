@@ -1,11 +1,41 @@
-<div align="center">
+# My Portfolio
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A clean, responsive, and modern portfolio website showcasing my projects, skills, and contact information. Built using React.js and styled with Tailwind CSS.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- Responsive design for all device sizes
+- Interactive UI with smooth animations
+- Showcases projects with descriptions and links
+- Contact form for easy communication
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Live Demo
 
-</div>
+Check out the live version of my portfolio here:  
+[https://myportfoliokpk.ccbp.tech/](https://myportfoliokpk.ccbp.tech/)
+
+## Technologies Used
+
+- React.js
+- Tailwind CSS
+- JavaScript (ES6+)
+- HTML5 & CSS3
+
+## How to Run Locally
+
+1. Clone the repository  
+   `git clone https://github.com/pavankumarkaniki/My-Portfolio.git`
+
+2. Navigate to the project directory  
+   `cd My-Portfolio`
+
+3. Install dependencies  
+   `npm install`
+
+4. Start the development server  
+   `npm start`
+
+---
+
+Feel free to explore and connect with me!
+
