@@ -12,7 +12,7 @@ A clean, responsive, and modern portfolio website showcasing my projects, skills
 ## Live Demo
 
 Check out the live version of my portfolio here:  
-[https://myportfoliokpk.ccbp.tech/](https://myportfoliokpk.ccbp.tech/)
+https://interactive-portfolio-8lim.onrender.com/
 
 ## Technologies Used
 
